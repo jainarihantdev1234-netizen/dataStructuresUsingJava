@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0234-palindrome-linked-list](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/0394-decode-string) |
 | [0946-validate-stack-sequences](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/0946-validate-stack-sequences) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Math
@@ -114,11 +115,13 @@ A collection of LeetCode questions to ace the coding interview!
 | [0239-sliding-window-maximum](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/0239-sliding-window-maximum) |
 | [0946-validate-stack-sequences](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/0946-validate-stack-sequences) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/0950-reveal-cards-in-increasing-order) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/0084-largest-rectangle-in-histogram) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
@@ -187,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0700-search-in-a-binary-search-tree](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/0938-range-sum-of-bst) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1382-balance-a-binary-search-tree](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/1382-balance-a-binary-search-tree) |
 ## Binary Tree
@@ -214,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0700-search-in-a-binary-search-tree](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/0938-range-sum-of-bst) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1382-balance-a-binary-search-tree](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/1382-balance-a-binary-search-tree) |
 ## Breadth-First Search
@@ -259,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0700-search-in-a-binary-search-tree](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/0938-range-sum-of-bst) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1382-balance-a-binary-search-tree](https://github.com/jainarihantdev1234-netizen/dataStructuresUsingJava/tree/master/1382-balance-a-binary-search-tree) |
 <!---LeetCode Topics End-->
